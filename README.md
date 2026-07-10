@@ -15,6 +15,7 @@
 
 ## ไฟล์สำคัญ
 
+- `claude_design/Insight Request Hub.html` - ไฟล์ HTML ต้นฉบับที่ export จาก Claude Design
 - `prototype/index.html` - clickable prototype
 - `outputs/Insight_Request_Hub_IT_Supervisor_Brief.docx` - brief สำหรับคุย IT และหัวหน้างาน
 - `outputs/Insight_Request_Hub_Manual_DB_Pipeline.docx` - manual, database design, pipeline และ Data Admin
